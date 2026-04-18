@@ -1,0 +1,88 @@
+╔══════════════════════════════════════════════════════════════════════╗
+║                   🚀 FREE API - QUICK REFERENCE                      ║
+╚══════════════════════════════════════════════════════════════════════╝
+
+📋 STEP-BY-STEP:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Go to: https://colab.research.google.com/
+2. Upload: API_on_Colab.ipynb
+3. Runtime → Change runtime type → T4 GPU → Save
+4. Runtime → Run all
+5. Wait 5-10 minutes
+6. Copy the URL that appears (https://xxxx.ngrok-free.app)
+7. Use in React:
+
+   const API_URL = "YOUR-URL-HERE";
+   
+   const response = await fetch(`${API_URL}/evaluate`, {
+     method: "POST",
+     headers: { "Content-Type": "application/json" },
+     body: JSON.stringify({
+       question: "What is photosynthesis?",
+       reference: "Plants use sunlight to make food.",
+       student: "Plants make oxygen."
+     })
+   });
+   
+   const result = await response.json();
+   console.log(result.result);
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+📁 YOUR FILES:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+START_HERE.md          → Read this first (simple 3-step guide)
+API_on_Colab.ipynb     → Upload this to Google Colab
+react_example.jsx      → Copy this code to your React app
+test_colab_api.py      → Test the API before using in React
+FREE_API_GUIDE.md      → Detailed instructions & troubleshooting
+COLAB_API_SUMMARY.md   → Complete overview & comparison
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+⚠️  IMPORTANT:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+✓ Keep Colab notebook running (don't close the tab)
+✓ URL changes each time you restart
+✓ Free for 12 hours, then restart
+✓ Perfect for development/testing
+✓ For production, use HuggingFace Spaces with GPU
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🧪 TEST FIRST:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+1. Edit test_colab_api.py
+2. Replace API_URL with your Colab URL
+3. Run: python test_colab_api.py
+4. Should see: ✅ ALL TESTS PASSED!
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+💡 TROUBLESHOOTING:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Problem: "Model not found"
+→ Did you select T4 GPU in Runtime settings?
+
+Problem: "Connection refused"
+→ Is Colab notebook still running?
+
+Problem: "ngrok not found"
+→ Notebook installs it automatically, wait for Cell 1
+
+Problem: API is slow
+→ First request is slow (warmup), then fast
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+🎯 NEXT ACTION:
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Open START_HERE.md and follow the 3 steps!
+
+╚══════════════════════════════════════════════════════════════════════╝
